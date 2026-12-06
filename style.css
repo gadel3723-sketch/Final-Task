@@ -1,50 +1,72 @@
-* { box-sizing: border-box; }
 body {
-  font-family: 'Segoe UI', Tahoma, sans-serif;
-  background: #f2f4f8;
-  color: #222;
-  margin: 0;
-  line-height: 1.9;
+  background-color: AliceBlue;
+  font-family: Arial;
+  color: DarkSlateGray;
+  padding: 20px;
 }
-header {
-  background: #1f4e79;
-  color: white;
+
+.container {
+  background-color: White;
+  padding: 30px;
+  margin: 20px;
+}
+
+h1 {
+  color: RoyalBlue;
+  font-size: 30px;
   text-align: center;
-  padding: 30px 15px;
 }
-header h1 span { color: #ffd966; }
-header nav a {
-  color: white;
-  margin: 0 12px;
-  text-decoration: none;
-  font-weight: bold;
+
+h2 {
+  color: RoyalBlue;
+  font-size: 22px;
 }
-main { max-width: 1000px; margin: 25px auto; padding: 0 15px; }
-.card {
-  background: white;
-  border-radius: 14px;
-  padding: 22px;
-  margin-bottom: 20px;
-  box-shadow: 0 4px 14px rgba(0,0,0,0.08);
+
+h3 {
+  color: MediumBlue;
+  font-size: 18px;
 }
-h2 { color: #1f4e79; border-right: 5px solid #c00000; padding-right: 10px; }
-button {
-  background: #c00000;
-  color: white;
-  border: none;
-  padding: 10px 18px;
-  border-radius: 10px;
-  cursor: pointer;
+
+p {
   font-size: 16px;
 }
-button:hover { background: #1f4e79; }
-.hidden { display: none; }
-#welcomeMsg { background: #fff3cd; padding: 12px; border-radius: 10px; font-weight: bold; }
-.table-wrap { overflow-x: auto; }
-table { width: 100%; border-collapse: collapse; text-align: center; }
-th, td { border: 1px solid #ccc; padding: 8px; }
-thead th { background: #1f4e79; color: white; }
-footer { text-align: center; padding: 20px; color: #666; }
-body.dark { background: #1e1e2e; color: #eee; }
-body.dark .card { background: #2a2a3d; }
-body.dark h2 { color: #ffd966; }
+
+ul {
+  font-size: 16px;
+}
+
+.example {
+  background-color: LightBlue;
+  color: DarkBlue;
+  padding: 10px;
+}
+
+img {
+  width: 100%;
+}
+
+table {
+  width: 100%;
+}
+
+th {
+  background-color: RoyalBlue;
+  color: White;
+}
+
+td {
+  background-color: White;
+  text-align: center;
+}
+
+button {
+  background-color: RoyalBlue;
+  color: White;
+  padding: 10px;
+  font-size: 15px;
+}
+
+#welcomeMsg {
+  color: RoyalBlue;
+  font-weight: bold;
+}
